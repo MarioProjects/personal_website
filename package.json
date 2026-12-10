@@ -10,45 +10,29 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/netlify": "^5.5.3",
-    "@astrojs/rss": "^4.0.7",
-    "@astrojs/sitemap": "^3.1.6",
-    "@astrojs/solid-js": "^4.4.2",
-    "@astrojs/svelte": "^5.7.1",
-    "@iconify-json/fa-brands": "^1.1.8",
-    "@iconify-json/mdi": "^1.1.67",
-    "@iconify-json/ri": "^1.1.20",
-    "@rive-app/canvas": "^2.16.0",
-    "@studio-freight/lenis": "^1.0.42",
-    "astro": "^4.15.9",
-    "astro-icon": "^1.1.0",
-    "astro-robots-txt": "^1.0.0",
-    "autoprefixer": "^10.4.19",
-    "d3": "^7.9.0",
-    "gsap": "^3.12.5",
-    "mdast-util-to-string": "^4.0.0",
-    "motion": "^10.18.0",
-    "reading-time": "^1.5.0",
-    "solid-js": "^1.8.17",
-    "svelte": "^4.2.17"
+    "@astrojs/sitemap": "^3.7.7",
+    "@iconify-json/mdi": "^1.2.3",
+    "@iconify-json/ri": "^1.2.10",
+    "astro": "^7.5.0",
+    "astro-icon": "^1.2.0",
+    "motion": "^10.18.0"
   },
   "devDependencies": {
-    "@types/d3": "^7.4.3",
-    "@unocss/astro": "^0.60.4",
-    "@unocss/postcss": "^0.60.4",
-    "@unocss/preset-uno": "^0.60.4",
-    "@unocss/reset": "^0.60.4",
-    "autoprefixer": "^10.4.19",
-    "markdown-it": "^14.1.0",
-    "motion": "^10.18.0",
-    "sanitize-html": "^2.13.0",
-    "unocss": "^0.60.4"
+    "@unocss/astro": "^66.14.0",
+    "@unocss/reset": "^66.14.0",
+    "unocss": "^66.14.0"
   },
   "packageManager": "pnpm@10.28.0",
   "pnpm": {
     "onlyBuiltDependencies": [
       "esbuild",
       "sharp"
-    ]
+    ],
+    "overrides": {
+      "mdast-util-to-hast@<13.2.1": "^13.2.1",
+      "rollup@<4.59.0": "^4.59.0",
+      "picomatch@<2.3.2": "^2.3.2",
+      "source-map-js@<1.2.2": "^1.2.2"
+    }
   }
 }

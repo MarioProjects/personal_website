@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://maparla.es/sitemap-index.xml
+Sitemap: https://maparla.es/sitemap-0.xml

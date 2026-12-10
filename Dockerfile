@@ -2,7 +2,7 @@
 # docker build -t bento-personal-site:latest .
 # docker run -d -p 9009:8080 --name bento-personal-site bento-personal-site
 # Use Node.js as the base image
-FROM node:20 AS builder
+FROM node:24 AS builder
 
 # Set the working directory in the container
 WORKDIR /app
@@ -15,7 +15,7 @@ COPY package.json pnpm-lock.yaml ./
 RUN npm install -g pnpm@10.28.0
 
 # Install dependencies
-RUN pnpm install
+RUN pnpm install --frozen-lockfile
 
 # Copy the rest of your project files into the container
 COPY . .
@@ -24,7 +24,7 @@ COPY . .
 RUN pnpm run build
 
 # Use a lightweight Node image for serving
-FROM node:20-alpine
+FROM node:24-alpine
 
 # Install http-server
 RUN npm install -g http-server
